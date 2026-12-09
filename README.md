@@ -8,7 +8,7 @@ Scam Drill SG is an Android app where an AI plays a scammer, such as a fake bank
 
 The browser demo is a lightweight, scripted version of the practice flow. It needs no API key, account, server or build step; messages stay in your browser and are not sent anywhere. It includes the six scam scenarios and a coaching debrief, but does not use AI, voice input or the Android app's language support.
 
-To publish it, open **Settings → Pages**, choose **Deploy from a branch**, select `main` or `master` and the `/docs` folder, then save. GitHub Pages will publish the demo from that folder. The Android app's original source remains separate under `app/`.
+To publish it, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The **Deploy GitHub Pages** workflow publishes `docs/` when changes are pushed to `master`; it can also be started manually from the Actions tab. The Android app's original source remains separate under `app/`.
 
 <!-- Add screenshots: home screen, call screen, dialect chat, debrief -->
 <!-- ![Call screen](docs/call.png) ![Debrief](docs/debrief.png) -->
