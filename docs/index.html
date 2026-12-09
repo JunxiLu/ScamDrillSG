@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f4">
+    <meta name="description" content="Practise spotting common scams with a free, private, no-sign-up demo.">
+    <link rel="icon" href="data:,">
+    <title>Scam Drill SG — practice safely</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Scam Drill SG home">
+        <span class="brand-mark" aria-hidden="true">SD</span>
+        <span>Scam Drill <span class="brand-location">SG</span></span>
+      </a>
+      <span class="privacy-pill"><span aria-hidden="true">●</span> Private by design</span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span aria-hidden="true">✳</span> A little practice goes a long way</p>
+        <h1 id="page-title">Spot the scam.<br><span>Keep your cool.</span></h1>
+        <p class="intro-copy">A safe place to practise what you’d do when a suspicious call or message comes in. No real people, no real money, no API key.</p>
+        <div class="trust-row">
+          <span><span aria-hidden="true">✓</span> Runs in your browser</span>
+          <span><span aria-hidden="true">✓</span> No sign-up</span>
+          <span><span aria-hidden="true">✓</span> Made-up details only</span>
+        </div>
+      </section>
+
+      <section class="demo" aria-label="Scam practice demo">
+        <div class="setup-panel" id="setup-panel">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">01 / CHOOSE A DRILL</p>
+              <h2>Which situation should we practise?</h2>
+            </div>
+            <span class="step-badge">~2 min</span>
+          </div>
+          <div class="scenario-grid" id="scenario-list" role="group" aria-label="Scam scenarios"></div>
+          <div class="safety-note">
+            <span class="note-icon" aria-hidden="true">i</span>
+            <p>This is a scripted learning demo, not an AI or a real conversation. Please never enter real personal or banking details.</p>
+          </div>
+          <button class="primary-button" id="start-button" type="button">Start practice <span aria-hidden="true">→</span></button>
+        </div>
+
+        <section class="chat-panel hidden" id="chat-panel" aria-label="Practice conversation">
+          <div class="chat-header">
+            <button class="icon-button" id="back-button" type="button" aria-label="Choose another scenario">←</button>
+            <div class="contact-avatar" id="contact-avatar" aria-hidden="true"></div>
+            <div class="contact-info">
+              <strong id="contact-name"></strong>
+              <span><span class="online-dot"></span> Practice simulation</span>
+            </div>
+            <button class="end-button" id="end-button" type="button">End drill</button>
+          </div>
+          <div class="simulation-banner"><span aria-hidden="true">⚠</span> SIMULATION — You can end this at any time</div>
+          <div class="messages" id="messages" aria-live="polite" aria-relevant="additions"></div>
+          <div class="chat-footer">
+            <form id="reply-form" class="reply-form">
+              <label class="sr-only" for="reply-input">Your reply</label>
+              <input id="reply-input" type="text" maxlength="240" autocomplete="off" placeholder="Type a reply..." required>
+              <button class="send-button" type="submit" aria-label="Send reply">↑</button>
+            </form>
+            <div class="chat-footer-meta"><span>Use made-up details only</span><span id="reply-count">0 / 5 replies</span></div>
+          </div>
+        </section>
+
+        <section class="debrief-panel hidden" id="debrief-panel" aria-labelledby="debrief-title">
+          <div class="debrief-heading">
+            <span class="debrief-icon" aria-hidden="true">✳</span>
+            <p class="eyebrow">02 / YOUR DEBRIEF</p>
+            <h2 id="debrief-title">Good work showing up.</h2>
+            <p id="debrief-summary"></p>
+          </div>
+          <div class="score-card" id="score-card">
+            <div><span class="score-label">SCAM SPOTTING SCORE</span><strong id="score-value">0</strong><span class="score-out-of">/ 100</span></div>
+            <div class="score-track" aria-hidden="true"><span id="score-bar"></span></div>
+            <p id="score-message"></p>
+          </div>
+          <div class="debrief-grid">
+            <article class="debrief-card">
+              <h3><span aria-hidden="true">🚩</span> Red flags to notice</h3>
+              <ul id="red-flag-list"></ul>
+            </article>
+            <article class="debrief-card">
+              <h3><span aria-hidden="true">🛡</span> A safer next step</h3>
+              <p id="safe-tip"></p>
+            </article>
+          </div>
+          <div class="real-help">
+            <div class="help-icon" aria-hidden="true">!</div>
+            <div><strong>If this happens for real</strong><p>Stop replying, and check with the organisation using a contact number you already trust. In Singapore, call the ScamShield Helpline at <a href="tel:1799">1799</a>. If you shared banking details or sent money, contact your bank immediately.</p></div>
+          </div>
+          <button class="primary-button" id="again-button" type="button">Practise another scenario <span aria-hidden="true">→</span></button>
+        </section>
+      </section>
+      <p class="site-note">Scam Drill SG is a practice tool, not a reporting service. If you are in immediate danger, call 999.</p>
+    </main>
+    <footer><span>Built for safer conversations in Singapore.</span><a href="https://www.scamshield.gov.sg/" target="_blank" rel="noreferrer">Visit ScamShield ↗</a></footer>
+  </body>
+</html>
